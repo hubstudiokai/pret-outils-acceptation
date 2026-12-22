@@ -1,0 +1,42 @@
+[
+  {
+    "id": "perceuse-a-percussion",
+    "name": "Perceuse à percussion",
+    "category": "Bricolage",
+    "description": "Pour le béton et la brique.",
+    "deposit": 5500,
+    "dueBack": null
+  },
+  {
+    "id": "echelle-telescopique",
+    "name": "Échelle télescopique",
+    "category": "Bricolage",
+    "description": "En aluminium, trois mètres vingt.",
+    "deposit": 6000,
+    "dueBack": "2027-01-01"
+  },
+  {
+    "id": "perceuse-a-colonne",
+    "name": "Perceuse à colonne",
+    "category": "Bricolage",
+    "description": "À fixer sur un établi.",
+    "deposit": 9000,
+    "dueBack": null
+  },
+  {
+    "id": "beche",
+    "name": "Bêche",
+    "category": "Jardin",
+    "description": "Manche en frêne.",
+    "deposit": 1250,
+    "dueBack": "2027-01-16"
+  },
+  {
+    "id": "machine-a-pain",
+    "name": "Machine à pain",
+    "category": "Maison",
+    "description": "Pour un pain d’un kilo.",
+    "deposit": 2000,
+    "dueBack": null
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "name": "pret-outils-acceptation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The acceptance tests of pret-outils, run by its CI.",
+  "type": "module",
+  "engines": {
+    "node": ">=24.15"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "jsdom": "31.3.0"
+  }
+}
